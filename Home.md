@@ -1,0 +1,3 @@
+Welcome to the college-management-system wiki!
+An Android application for college is an application that can be accessed throughout the organization and especially by students well with proper login provided when needed. This application can be used by students using their smart phones. Using this application students will able to stay updated with their college events, circular notices, exam time table. An android based college campus to share the college campus activities application will provide updates to the students of their respective departments, notices regarding the recruiting company, campus interview date and other placement activities.
+[android project ideas](http://codeshoppy.com/android-projects-titles-ieee.html)
